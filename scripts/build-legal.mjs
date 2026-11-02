@@ -9,7 +9,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const config = JSON.parse(readFileSync(join(root, "src/config.json"), "utf8"));
 const { email, whatsappDisplay, whatsappNumber } = config.contact;
 
-const UPDATED = "27 septembre 2026";
+const UPDATED = "2 novembre 2026";
 const SITE = "https://sahelsoft.tech";
 const mail = `<a href="mailto:${email}">${email}</a>`;
 const whatsapp = `<a href="https://wa.me/${whatsappNumber}">${whatsappDisplay}</a>`;
@@ -198,7 +198,9 @@ page({
 </ul>
 <div class="note amber">Vider les données du navigateur ou désinstaller l'application supprime définitivement les données non sauvegardées. Pensez à exporter une sauvegarde régulièrement.</div>`),
     section("logiciels-windows", "Logiciel Windows : FleetMaster", `<p>FleetMaster s'installe sur votre ordinateur. Les données (véhicules, entretiens, carburant, coûts…) et la licence sont enregistrées localement sur l'ordinateur et ne sont pas transmises à SahelSoft.</p>`),
-    section("site-web", "Site sahelsoft.tech", `<p>Le site ne dépose pas de cookie publicitaire et n'utilise pas d'outil de mesure d'audience. Il est hébergé par Netlify, qui enregistre des journaux techniques (adresse IP, navigateur, pages demandées) pour assurer la sécurité et le bon fonctionnement du service. Les polices d'écriture sont chargées depuis Google Fonts. Les boutons « WhatsApp » ouvrent l'application WhatsApp, soumise à ses propres conditions.</p>`),
+    section("site-web", "Site sahelsoft.tech", `<p>Le site ne dépose aucun cookie, publicitaire ou de mesure d'audience. Il est hébergé par Netlify, qui enregistre des journaux techniques (adresse IP, navigateur, pages demandées) pour assurer la sécurité et le bon fonctionnement du service.</p>
+<p><strong>Statistiques de fréquentation.</strong> Nous utilisons Netlify Analytics pour connaître la fréquentation du site : nombre de visites, pages consultées, sites d'où proviennent les visiteurs et pays. Ces statistiques sont calculées par l'hébergeur à partir de ses journaux techniques, sans cookie ni traceur dans votre navigateur. Elles nous sont présentées uniquement sous forme de chiffres globaux et ne nous permettent pas de vous identifier.</p>
+<p>Les polices d'écriture sont chargées depuis Google Fonts. Les boutons « WhatsApp » ouvrent l'application WhatsApp, soumise à ses propres conditions.</p>`),
     section("partage", "Partage avec des tiers", `<p>SahelSoft ne partage vos données qu'avec les prestataires nécessaires au fonctionnement des services, et uniquement pour les fonctionnalités que vous utilisez :</p>
 <div class="table-wrap"><table>
 <thead><tr><th>Prestataire</th><th>Rôle</th></tr></thead>
@@ -206,7 +208,7 @@ page({
 <tr><td>Google (Play, AdMob, connexion Google, Drive, Gemini)</td><td>Distribution et paiement Android, publicité (SuguCash), connexion, sauvegarde, diagnostic photo (AgriSuivi Pro)</td></tr>
 <tr><td>Supabase</td><td>Hébergement de la synchronisation en équipe (Sahel Caisse, SahelStock, SahelPaie, SahelImmo) et du diagnostic photo d'AgriSuivi Pro</td></tr>
 <tr><td>Chariow</td><td>Vente en ligne et gestion des licences des applications web</td></tr>
-<tr><td>Netlify</td><td>Hébergement du site et des applications web</td></tr>
+<tr><td>Netlify</td><td>Hébergement du site et des applications web, statistiques de fréquentation anonymes du site</td></tr>
 </tbody></table></div>
 <p>Vos données peuvent également être communiquées si la loi l'exige, sur demande d'une autorité compétente. Certains de ces prestataires peuvent traiter des données hors du Mali ; ils appliquent leurs propres garanties de sécurité et de confidentialité.</p>`),
     section("conservation", "Durée de conservation", `<ul>
