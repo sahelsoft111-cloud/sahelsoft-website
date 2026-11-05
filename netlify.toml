@@ -5,6 +5,14 @@
 [build.environment]
   NODE_VERSION = "20"
 
+# The default Netlify address serves the same site: send visitors and Google to the
+# real domain so search results stop showing sahelsoft.netlify.app.
+[[redirects]]
+  from = "https://sahelsoft.netlify.app/*"
+  to = "https://sahelsoft.tech/:splat"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/sugucash"
   to = "/sugucash/index.html"
