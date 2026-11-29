@@ -460,6 +460,62 @@
       ]
     },
     {
+      "id": "saheletafi",
+      "name": "SahelEtafi",
+      "icon": "/images/icons/saheletafi.png",
+      "category": "rh-fiscalite",
+      "tagline": "États financiers SYSCOHADA à partir de la balance",
+      "description": "Importez votre balance Excel et obtenez automatiquement le bilan, le compte de résultat, le tableau des flux de trésorerie et les notes annexes au format SYSCOHADA révisé. Imprimez la liasse DGI ou remplissez directement le modèle Excel de dépôt en ligne.",
+      "features": [
+        "Import de la balance Excel ou CSV",
+        "Bilan et compte de résultat",
+        "Tableau des flux de trésorerie",
+        "Les 45 notes annexes",
+        "Liasse PDF au format DGI",
+        "Remplissage du modèle Excel DGI",
+        "Contrôles de cohérence automatiques",
+        "Lien avec SahelImmo"
+      ],
+      "platforms": [
+        "Web",
+        "PC"
+      ],
+      "status": "available",
+      "statusLabel": "Disponible",
+      "price": "",
+      "device": "desktop",
+      "screenshots": [
+        {
+          "src": "/images/saheletafi/saheletafi-01-tableau-de-bord.webp",
+          "alt": "Capture SahelEtafi - tableau de bord",
+          "label": "Tableau de bord"
+        },
+        {
+          "src": "/images/saheletafi/saheletafi-02-bilan.webp",
+          "alt": "Capture SahelEtafi - bilan SYSCOHADA",
+          "label": "Bilan"
+        },
+        {
+          "src": "/images/saheletafi/saheletafi-03-notes.webp",
+          "alt": "Capture SahelEtafi - notes annexes",
+          "label": "Notes annexes"
+        },
+        {
+          "src": "/images/saheletafi/saheletafi-04-export.webp",
+          "alt": "Capture SahelEtafi - impression et export DGI",
+          "label": "Impression et export DGI"
+        }
+      ],
+      "links": {
+        "playStore": "",
+        "windows": "",
+        "web": "https://etafi.sahelsoft.tech",
+        "buy": ""
+      },
+      "detailPage": "",
+      "phoneShots": []
+    },
+    {
       "id": "agrisuivi-pro",
       "name": "AgriSuivi Pro",
       "icon": "/images/icons/agrisuivi-pro.webp",
