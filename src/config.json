@@ -397,6 +397,62 @@
       ]
     },
     {
+      "id": "sahelcompta",
+      "name": "SahelCompta",
+      "icon": "/images/icons/sahelcompta.png",
+      "category": "rh-fiscalite",
+      "tagline": "Comptabilité générale SYSCOHADA révisé en ligne",
+      "description": "Saisissez vos écritures par journal, entièrement au clavier, et obtenez en temps réel la balance, le grand livre, le bilan, le compte de résultat et le tableau des flux de trésorerie au format SYSCOHADA. Lettrage, rapprochement bancaire, TVA et contrôles avant clôture inclus.",
+      "features": [
+        "Saisie par journal au kilomètre",
+        "Plan comptable SYSCOHADA révisé",
+        "Balance, grand livre et livre-journal",
+        "Bilan, compte de résultat et TFT",
+        "Lettrage et rapprochement bancaire",
+        "TVA et immobilisations",
+        "Contrôles avant clôture",
+        "Plusieurs dossiers et utilisateurs"
+      ],
+      "platforms": [
+        "Web",
+        "PC"
+      ],
+      "status": "available",
+      "statusLabel": "Disponible",
+      "price": "",
+      "device": "desktop",
+      "screenshots": [
+        {
+          "src": "/images/sahelcompta/sahelcompta-01-saisie.webp",
+          "alt": "Capture SahelCompta - saisie par journal",
+          "label": "Saisie par journal"
+        },
+        {
+          "src": "/images/sahelcompta/sahelcompta-02-balance.webp",
+          "alt": "Capture SahelCompta - balance générale à 6 colonnes",
+          "label": "Balance générale"
+        },
+        {
+          "src": "/images/sahelcompta/sahelcompta-03-compte-resultat.webp",
+          "alt": "Capture SahelCompta - compte de résultat SYSCOHADA",
+          "label": "Compte de résultat"
+        },
+        {
+          "src": "/images/sahelcompta/sahelcompta-04-bilan.webp",
+          "alt": "Capture SahelCompta - bilan actif",
+          "label": "Bilan"
+        }
+      ],
+      "links": {
+        "playStore": "",
+        "windows": "",
+        "web": "https://compta.sahelsoft.tech",
+        "buy": ""
+      },
+      "detailPage": "",
+      "phoneShots": []
+    },
+    {
       "id": "sahelimmo",
       "name": "SahelImmo",
       "icon": "/images/icons/sahelimmo.png",
