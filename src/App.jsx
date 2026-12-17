@@ -256,7 +256,7 @@ function Hero() {
             className={`reveal mt-5 max-w-2xl text-lg font-semibold leading-8 text-slate-700 ${inView ? "is-visible" : ""}`}
             style={{ "--reveal-delay": "180ms" }}
           >
-            Caisse, devis et factures, paie, fiscalité, immobilisations, stock, agriculture : SahelSoft développe des logiciels simples et accessibles pour gérer votre activité au quotidien.
+            Caisse, devis et factures, paie, fiscalité, immobilisations, stock, chantiers BTP, agriculture : SahelSoft développe des logiciels simples et accessibles pour gérer votre activité au quotidien.
           </p>
           <div
             className={`reveal mt-7 flex flex-col gap-3 sm:flex-row ${inView ? "is-visible" : ""}`}

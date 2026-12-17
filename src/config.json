@@ -266,6 +266,62 @@
       "detailPage": ""
     },
     {
+      "id": "sahelbtp",
+      "name": "SahelBtp",
+      "icon": "/images/icons/sahelbtp.png",
+      "category": "gestion",
+      "tagline": "Gestion de chantiers BTP",
+      "description": "Suivez chaque chantier de bout en bout : budget et avancement, devis et DQE avec bibliothèque de prix, factures et décomptes de marchés publics, achats, stocks, main-d'œuvre et matériel, avec la marge estimée en temps réel.",
+      "features": [
+        "Budget consommé face à l'avancement",
+        "Devis / DQE et bibliothèque de prix",
+        "Factures et décomptes de marchés publics",
+        "Cautions bancaires et retenues de garantie",
+        "Achats, fournisseurs et stocks de chantier",
+        "Pointage des ouvriers et matériel",
+        "Plusieurs utilisateurs avec rôles",
+        "Export des écritures vers SahelCompta"
+      ],
+      "platforms": [
+        "Web",
+        "PC",
+        "Mobile"
+      ],
+      "status": "available",
+      "statusLabel": "Disponible",
+      "price": "",
+      "device": "desktop",
+      "screenshots": [
+        {
+          "src": "/images/sahelbtp/sahelbtp-01-tableau-de-bord.webp",
+          "alt": "Capture SahelBtp - tableau de bord",
+          "label": "Tableau de bord"
+        },
+        {
+          "src": "/images/sahelbtp/sahelbtp-02-chantiers.webp",
+          "alt": "Capture SahelBtp - liste des chantiers",
+          "label": "Chantiers"
+        },
+        {
+          "src": "/images/sahelbtp/sahelbtp-03-devis.webp",
+          "alt": "Capture SahelBtp - devis",
+          "label": "Devis"
+        },
+        {
+          "src": "/images/sahelbtp/sahelbtp-04-depenses.webp",
+          "alt": "Capture SahelBtp - dépenses et matériaux",
+          "label": "Dépenses et matériaux"
+        }
+      ],
+      "links": {
+        "playStore": "",
+        "windows": "",
+        "web": "https://btp.sahelsoft.tech",
+        "buy": "https://dcshiuyj.mychariow.com/sahelbtp"
+      },
+      "detailPage": ""
+    },
+    {
       "id": "fisca-plus",
       "name": "Fisca+",
       "icon": "/images/icons/fisca-plus.png",
